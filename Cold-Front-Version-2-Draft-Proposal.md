@@ -6,8 +6,8 @@ Continue notion that **CORE** is Projects, allocations and resources but enhance
 * 	?define a true API (python and REST) for the automation / worker queue?
 
 Potentially add or significantly improve core functionality for:
-*       ?Messaging and notifications (functionality to make it easier to optionally trigger on events and improvements to opt-in/out for users)
-*       ?More robust options for access controls / permissions. Extend Django groups, etc?
+* 	?Messaging and notifications (functionality to make it easier to optionally trigger on events and improvements to opt-in/out for users)
+* 	?More robust options for access controls / permissions. Extend Django groups, etc?
 
 2.0 should not have anything that needs to be undone / removed from the code?
 
