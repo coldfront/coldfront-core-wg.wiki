@@ -8,7 +8,7 @@ Continue notion that **CORE** is Projects, allocations and resources but enhance
 Potentially add or significantly improve core functionality for:
 * 	?Messaging and notifications (functionality to make it easier to optionally trigger on events and improvements to opt-in/out for users)
 * 	?More robust options for access controls / permissions. Extend Django groups, etc?
-* 	?Login framework that may make it easier to plugin whatever auth system a site uses (not committing to supporting specific auth systems -- may be more documentation / examples than architecture)
+* 	?Login framework that may make it easier to plugin whatever auth system a site uses (not committing to supporting specific auth systems -- may be more documentation / examples than architecture) -- it was suggested to review how Open OnDemand handles this as a potential reference point.
 
 2.0 should not have anything that needs to be undone / removed from the code?
 
